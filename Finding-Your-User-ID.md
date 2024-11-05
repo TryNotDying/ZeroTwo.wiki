@@ -1,6 +1,6 @@
 # Welcome to the ZeroTwo wiki!
 ![banner4](https://github.com/user-attachments/assets/37edfd0f-6be9-49c8-a34f-6deedde39f47)
-### User ID: A long randomized string provided by discords developer application page.
+### User ID: A long randomized numeral string provided by discords in-app developer feature.
 
 
 ***
